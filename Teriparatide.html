@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teriparatide: the signal to build bone</title>
+<meta name="claude:search" content="An interactive explainer of teriparatide for non-scientists. Readers compare healthy and osteoporotic bone, explore the 34 amino acid chain and play through how once-daily pulses stimulate bone formation.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8faff;--card:#fff;--ink:#0d1b4c;--blue:#3d6fe0;--cyan:#0795ad;--violet:#7657d6;--soft:#e6edfd;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#091030;--card:#111b45;--ink:#eef2ff;--blue:#7ea4ff;--cyan:#4fd6e8;--violet:#b29bff;--soft:#1b2860}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#091030;--card:#111b45;--ink:#eef2ff;--blue:#7ea4ff;--cyan:#4fd6e8;--violet:#b29bff;--soft:#1b2860}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Figtree,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:2;display:flex;gap:18px;overflow-x:auto;padding:10px 20px;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-size:15px}nav a:hover{color:var(--blue)}
+#bar{position:absolute;left:0;bottom:0;height:3px;background:var(--cyan);width:0}
+section{max-width:960px;margin:auto;padding:90px 22px 0}
+h1,h2,h3{font-family:Fraunces,serif;line-height:1.1;margin:0 0 16px}
+h1{font-size:clamp(2.8rem,9vw,6rem)}h2{font-size:clamp(2rem,5vw,3rem)}
+svg{display:block;width:100%;height:auto;fill:var(--ink)}
+.stage{background:var(--card);border-radius:28px;padding:22px;border:1px solid var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;align-items:center}
+button{font:600 16px Figtree,sans-serif;color:var(--ink);background:none;border:1.5px solid var(--blue);border-radius:99px;padding:7px 16px;cursor:pointer}
+button[aria-pressed=true]{background:var(--blue);color:var(--bg)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}input{width:100%;accent-color:var(--blue)}
+.aa{cursor:pointer}.aa:hover circle{stroke:var(--ink);stroke-width:3}
+.sc{opacity:.12;transition:opacity .7s,transform 1.4s}.on{opacity:1}
+.js section{opacity:0;transform:translateY(24px);transition:.7s}.js section.seen{opacity:1;transform:none}
+a{color:var(--blue)}small{font-size:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<nav><a href="#intro">The molecule</a><a href="#bone">Weak bone</a><a href="#meet">Structure</a><a href="#how">How it works</a><a href="#take">Injection</a><a href="#insight">Insights</a><a href="#end">Takeaway</a><i id="bar"></i></nav>
+
+<section id="intro"><h1>A daily signal that tells bone to build</h1>
+<p><b>Teriparatide</b> is a medicine for certain people with osteoporosis at high risk of broken bones. It is a <b>peptide</b>: a short chain of amino acids, the building blocks of proteins. Think of it as a brief text message to your bone-building cells.</p>
+<p>First, the problem it addresses.</p></section>
+
+<section id="bone"><h2>When bone loses its scaffolding</h2>
+<p>Bone is living tissue. Cells called <b>osteoclasts</b> remove old bone (resorption) and <b>osteoblasts</b> build new bone (formation). In osteoporosis, bone mass falls and its inner structure deteriorates, so bones break more easily. Age, low oestrogen after menopause and long-term steroid medicines can all contribute.</p>
+<div class="stage"><svg id="lattice" viewBox="0 0 600 260" role="img" aria-label="Schematic of the spongy inside of bone, losing struts as the slider moves"></svg>
+<label>Drag from healthy to osteoporotic bone<input id="loss" type="range" min="0" max="100" value="0"></label><p id="bt" aria-live="polite"></p></div></section>
+
+<section id="meet"><h2>Meet a copy of part of a hormone</h2>
+<p>Your body’s parathyroid hormone (PTH) has 84 amino acids. Teriparatide is identical to the <b>first 34</b>, the biologically active end. It is made by engineered <i>E. coli</i> bacteria (in Forteo). Formula C₁₈₁H₂₉₁N₅₅O₅₁S₂; molecular weight 4117.8 daltons.</p>
+<div class="stage"><svg id="chain" viewBox="0 0 600 230" aria-label="The 34 amino acids in order"></svg><p id="aat" aria-live="polite">Select any bead to name that amino acid. The wavy layout shows sequence, not true 3D shape.</p></div></section>
+
+<section id="how"><h2>How it works</h2><p>Play the story, or choose a step.</p>
+<div class="stage"><svg viewBox="0 0 600 320" role="img" aria-labelledby="st">
+<g class="sc" id="g0"><path d="M20 60L90 130" stroke="var(--violet)" stroke-width="12"/><path d="M90 130L112 152" stroke="var(--ink)" stroke-width="2"/><text x="20" y="40">Under the skin</text></g>
+<rect x="20" y="175" width="560" height="22" rx="11" style="fill:var(--soft)"/><text x="30" y="218" font-size="15">Bloodstream</text>
+<g class="sc" id="g1"><path d="M252 112V65H268V90H292V65H308V112Z" style="fill:var(--cyan)"/><text x="232" y="50">PTH1 receptor</text></g>
+<ellipse cx="300" cy="140" rx="135" ry="34" fill="none" stroke="var(--blue)" stroke-width="3"/><text x="450" y="125" font-size="15">Osteoblast-</text><text x="450" y="143" font-size="15">family cell</text>
+<g class="sc" id="g2" style="fill:var(--violet)"><circle cx="255" cy="140" r="9"/><circle cx="290" cy="150" r="9"/><circle cx="330" cy="138" r="9"/><text x="345" y="146" font-size="15">cAMP</text></g>
+<g class="sc" id="g3" style="fill:var(--blue)"><ellipse cx="90" cy="265" rx="30" ry="15"/><ellipse cx="160" cy="265" rx="30" ry="15"/><ellipse cx="230" cy="265" rx="30" ry="15"/><text x="275" y="268">More active builders</text></g>
+<rect x="20" y="295" width="560" height="14" style="fill:var(--ink)" opacity=".35"/>
+<g class="sc" id="g4"><rect x="20" y="282" width="560" height="13" style="fill:var(--cyan)"/><text x="450" y="268">New bone</text></g>
+<g id="drug" style="transition:transform 1.4s"><circle r="13" style="fill:var(--violet)"/><text y="5" text-anchor="middle" font-size="12" style="fill:var(--card)">34</text></g>
+</svg>
+<div class="btns" id="steps"></div><h3 id="st"></h3><p id="sp" aria-live="polite"></p></div>
+<h3 style="margin-top:44px">Why timing changes everything</h3>
+<div class="stage"><div class="btns"><button id="pulse" aria-pressed="true">Once-daily pulse</button><button id="cont" aria-pressed="false">Constant high exposure</button></div>
+<svg viewBox="0 0 600 130" role="img" aria-label="Schematic of hormone level over three days"><path id="curve" fill="none" stroke="var(--violet)" stroke-width="4"/><text x="0" y="125" font-size="15">Day 1</text><text x="200" y="125" font-size="15">Day 2</text><text x="400" y="125" font-size="15">Day 3</text></svg><p id="tt" aria-live="polite"></p><small>Schematic, not measured data.</small></div></section>
+
+<section id="take"><div class="two"><div><h2>One small injection a day</h2><p>A prefilled pen delivers 20 micrograms <b>under the skin</b> (subcutaneously) of the thigh or abdomen. A health professional teaches the technique. It is not for veins or muscle.</p><p>The level in blood peaks after about 30 minutes and is essentially gone within 3 hours. That short visit is the pulse.</p></div>
+<svg viewBox="0 0 300 300" role="img" aria-label="Injection areas on the abdomen and thighs"><path d="M90 20H210L195 110L215 170L200 290H165L150 190L135 290H100L85 170L105 110Z" style="fill:var(--soft)"/><g style="fill:var(--cyan)" opacity=".7"><ellipse cx="150" cy="135" rx="38" ry="22"/><ellipse cx="115" cy="215" rx="13" ry="35"/><ellipse cx="185" cy="215" rx="13" ry="35"/></g><text x="215" y="138">Abdomen</text><text x="215" y="220">Thigh</text></svg></div></section>
+
+<section id="insight"><h2>Two things worth knowing</h2><div class="two">
+<div><h3>A builder, not just a brake</h3><p>Many osteoporosis medicines, such as bisphosphonates, mainly slow bone removal. Teriparatide is <b>anabolic</b>: it stimulates new bone formation. It was approved in the US as Forteo in 2002.</p></div>
+<div><h3>A safety story that changed</h3><p>High exposure caused bone cancer (osteosarcoma) in rats, leading to a prominent boxed warning. Observational studies in people did not show increased risk, and the box was removed in 2020. Cautions remain, and data beyond 2 years are limited.</p></div></div></section>
+
+<section id="end"><h2>Short pulse, lasting structure</h2>
+<div class="stage"><h3>Daily pulse → PTH1 receptor → cell signal → builders outpace removers → more bone mass and strength</h3><p>In postmenopausal women with osteoporosis, it reduced the risk of spine and other fractures.</p></div>
+<p><small>For education only, not medical advice. It is not suitable for everyone. Side effects include joint aches, pain, nausea and dizziness; allergic reactions can occur. Use beyond 2 years in a lifetime is considered only if fracture risk remains high. Speak with a doctor.</small></p>
+<h3>References</h3><p><small>
+<a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021318s059lbl.pdf">FDA Forteo prescribing information, 2026</a><br>
+<a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2002/21318_forteo_lbl.pdf">FDA Forteo label, 2002</a><br>
+<a href="https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/021318Orig1s054.pdf">FDA labeling record: boxed warning removal</a><br>
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8807523">Martin TJ. PTH1R actions on bone (2022)</a><br>
+<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6124169">Review of PTH therapy and signalling (2017)</a></small></p></section>
+<div style="height:60px"></div>
+<script>
+const $=id=>document.getElementById(id);
+function bone(v){let h='',k=0;for(let y=0;y<5;y++)for(let x=0;x<11;x++){const px=30+x*54+(y%2)*14,py=20+y*55;for(const[dx,dy,ok]of[[54,0,x<10],[14,55,y<4&&!(y%2)],[-14,55,y<4&&y%2]]){if(!ok)continue;if((k++*37)%100>=v*.55)h+=`<path d="M${px} ${py}l${dx} ${dy}" stroke="var(--blue)" stroke-linecap="round" stroke-width="${13-v*.08}"/>`}}
+$('lattice').innerHTML=h;$('bt').textContent=v<30?'Healthy: thick, well-connected struts share the load, like a sturdy scaffold.':v<70?'Losing bone: struts are thinning and some connections are gone.':'Osteoporotic: thin, broken connections leave the scaffold fragile.'}
+$('loss').oninput=e=>bone(+e.target.value);bone(0);
+'Ser Val Ser Glu Ile Gln Leu Met His Asn Leu Gly Lys His Leu Asn Ser Met Glu Arg Val Glu Trp Leu Arg Lys Lys Leu Gln Asp Val His Asn Phe'.split(' ').forEach((a,i)=>{const x=25+(i%12)*50,r=Math.floor(i/12),y=45+r*70+Math.sin(i*1.4)*18,g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','aa');g.setAttribute('tabindex',0);g.innerHTML=`<circle cx="${x}" cy="${y}" r="21" style="fill:var(--${['blue','cyan','violet'][r]})"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="14" style="fill:var(--card)">${a}</text>`;g.onclick=g.onfocus=()=>$('aat').textContent=`Position ${i+1} of 34: ${a}`;$('chain').append(g)});
+const S=[['Enter','Injected under the skin, teriparatide is absorbed into the blood.',120,160],['Bind','It binds the PTH1 receptor on cells of the bone-building family, like a key in a lock.',280,90],['Signal','The receptor passes the message inside, mainly by raising a messenger called cAMP, which activates the enzyme protein kinase A. Other pathways also take part.',280,90],['Activate','With daily pulses, more osteoblasts form, they work more, and fewer die early.',280,90],['Build','New bone forms on inner and outer surfaces. Removal also rises later, but early on formation leads.',550,186],['Strengthen','Over months, bone mass and strength increase, and fracture risk falls in studied patients.',550,186]];
+let n=0,t;function show(i){n=i;const s=S[i];$('drug').style.transform=`translate(${s[2]}px,${s[3]}px)`;for(let j=0;j<5;j++)$('g'+j).classList.toggle('on',j==0?i==0:j<=Math.min(i,4));$('st').textContent=`${i+1}. ${s[0]}`;$('sp').textContent=s[1];[...$('steps').children].slice(0,6).forEach((b,j)=>b.setAttribute('aria-pressed',i==j))}
+S.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s[0];b.onclick=()=>{clearInterval(t);show(i)};$('steps').append(b)});
+const p=document.createElement('button');p.textContent='▶ Play story';p.onclick=()=>{clearInterval(t);show(0);t=setInterval(()=>{if(n>=5)return clearInterval(t);show(n+1)},3500)};$('steps').append(p);show(0);
+function timing(c){$('curve').setAttribute('d',c?'M0 30H600':'M0 100'+[0,200,400].map(x=>`L${x+10} 100Q${x+30} -20 ${x+55} 55T${x+100} 100`).join('')+'H600');$('tt').textContent=c?'When PTH stays high, as in hyperparathyroidism, bone removal can outpace building.':'A brief daily rise favours osteoblasts (builders) over osteoclasts (removers).';$('pulse').setAttribute('aria-pressed',!c);$('cont').setAttribute('aria-pressed',c)}
+$('pulse').onclick=()=>timing(false);$('cont').onclick=()=>timing(true);timing(false);
+if('IntersectionObserver'in window){document.body.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('seen')),{threshold:.05});document.querySelectorAll('section').forEach(s=>o.observe(s))}
+addEventListener('scroll',()=>$('bar').style.width=100*scrollY/(document.documentElement.scrollHeight-innerHeight)+'%');
+</script></body></html>
